@@ -1,6 +1,6 @@
 {
   "versionCode": 9,
-  "versionName": 2.12.3",
+  "versionName": 2.3.0",
   "changelog": "¡Gran actualización! Añadido JNGP MIDI Controller, Sound Library, Instrument Creator y RTP-MIDI.",
   "downloadUrl": "https://github.com/guillenjaciel112-oss/JNGP-RTA-RELEASES/releases/download/v2.2.0/app-debug.apk",
   "sha256": "099060CAFF0B7578C6014818346230C7E92389FC326811E103251DB0F41D0D5B"
